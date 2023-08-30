@@ -14,14 +14,20 @@ javascript is high-level, object-oriented,Multi-paradigm, Programing-language <b
 
 ---
 ## 📘 Linking Javascript Files
-liking fi,es
 ```javascript
+<head>
+<script>
 let js="hello";
 if(js === "hello") alert("javascript is Fun!");
   
 10+23%2-3 // nothing show anything because we dont give command to print the result
  console.log(10+232*4-3);    
      // console is just an enviroment that bulit to execute a small piece of and show results immediately  so 
- 
+    </script>
+</head>
+<body>
+    <h1>Hi This is ls 1 </h1> // this line show when alert function is done
+</body>  
+</html>
 ```
 ---
