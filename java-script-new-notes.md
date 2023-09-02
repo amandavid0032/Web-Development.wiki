@@ -31,3 +31,30 @@ if(js === "hello") alert("javascript is Fun!");
 </html>
 ```
 ---
+## 📘 Data type
+![Screenshot (201)](https://github.com/amandavid0032/Web-Development/assets/86879390/a7159d63-e2a4-4b3e-bf11-bd965c04b755)
+![Screenshot (200)](https://github.com/amandavid0032/Web-Development/assets/86879390/008d5f79-e7aa-4bb2-873b-6eed0d08e2e0)
+---
+```javascript
+    
+    let a = 'aman';
+    console.log(typeof a); //string
+    let b = 123;
+    console.log(typeof b); //number
+    let c = [1, 2, 3, 4, 5, 6];//In JavaScript, arrays are a special type of object. When you use typeof on an array, 
+// it will return "object" because arrays are objects that have additional methods and properties specifically designed for working with ordered 
+// collections of data.
+    console.log(typeof c);
+    let e = true;
+    console.log(e) //true
+    let f;
+    console.log(typeof f); // undefine
+    console.log(typeof null);  //object
+
+
+   let email='amandavid@gmail.com';
+   email='aman@mail.com';   // soo let used when we sure the that variable value change in future or anytime;
+  
+   const dob='2000'; // so const value can't be changed in any condition;
+  
+```
