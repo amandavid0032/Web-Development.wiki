@@ -58,3 +58,12 @@ if(js === "hello") alert("javascript is Fun!");
    const dob='2000'; // so const value can't be changed in any condition;
   
 ```
+---
+## 📘 Type Conversion and coercion
+Type Conversion when we manually convert From one type to another
+```javascript
+const year='2000';
+console.log(year+23); //output 200023 in this case the value is not add because year is a string;
+
+const year='2000';
+console.log(Number(year)+23); //output 2023 in this case the value is add because Number convert the string into number
