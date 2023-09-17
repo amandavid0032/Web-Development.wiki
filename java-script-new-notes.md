@@ -67,3 +67,22 @@ console.log(year+23); //output 200023 in this case the value is not add because 
 
 const year='2000';
 console.log(Number(year)+23); //output 2023 in this case the value is add because Number convert the string into number
+```
+---
+
+**Type coercion**
+```javascript
+console.log('25'+'25'+10) // output wll be 252510 because javascript can't convert it into number;
+
+console.log(+'25'+25+'10')  //5010  +'25' attempts to convert the string '25' to a number using the unary plus operator +. It successfully converts '25' to the number 25. 
+
+console.log('25'-'5'-'10') //10 why because the javascript auttomatcal convert the nto number when it is a **-** function 
+
+console.log('25'*'2') // // 50 because it convert it into number and multiply it
+```
+---
+
+## 📘 DOM (Document Object Model)
+dom is stand for **Document object model**
+
+ 
