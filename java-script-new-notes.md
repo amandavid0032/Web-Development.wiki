@@ -83,6 +83,11 @@ console.log('25'*'2') // // 50 because it convert it into number and multiply it
 ---
 
 ## 📘 DOM (Document Object Model)
-dom is stand for **Document object model**
+Dom is stand for **Document object model** Structured representation Of Html Documents Allow Javascpit To access Html Elements And style Elements To Manipulate Them (change Text Html attribute  and even css Styles) 
+![Screenshot (223)](https://github.com/amandavid0032/Web-Development/assets/86879390/a30c9997-f24a-41bc-9b34-87e6ff2252ea)
+
+
+ 
+
 
  
