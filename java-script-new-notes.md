@@ -81,10 +81,12 @@ console.log('25'-'5'-'10') //10 why because the javascript auttomatcal convert t
 console.log('25'*'2') // // 50 because it convert it into number and multiply it
 ```
 ---
-
 ## 📘 DOM (Document Object Model)
-Dom is stand for **Document object model** Structured representation Of Html Documents Allow Javascpit To access Html Elements And style Elements To Manipulate Them (change Text Html attribute  and even css Styles) 
-![Screenshot (223)](https://github.com/amandavid0032/Web-Development/assets/86879390/a30c9997-f24a-41bc-9b34-87e6ff2252ea)
+Dom is stand for **Document object model** Structured representation Of Html Documents Allow Javascpit To access Html Elements And style Elements To Manipulate Them (change Text Html attribute  and even css Styles)
+![Screenshot (223)](https://github.com/amandavid0032/Web-Development/assets/86879390/3b592518-8c55-4286-851b-7dc200a5c58d)
+![Screenshot (224)](https://github.com/amandavid0032/Web-Development/assets/86879390/77c850f7-1e2e-47a5-9fe9-6af5c7d6f37b)
+
+
 
 
  
