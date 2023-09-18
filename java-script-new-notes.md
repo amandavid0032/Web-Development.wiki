@@ -84,7 +84,28 @@ console.log('25'*'2') // // 50 because it convert it into number and multiply it
 ## 📘 DOM (Document Object Model)
 Dom is stand for **Document object model** Structured representation Of Html Documents Allow Javascpit To access Html Elements And style Elements To Manipulate Them (change Text Html attribute  and even css Styles)
 ![Screenshot (223)](https://github.com/amandavid0032/Web-Development/assets/86879390/3b592518-8c55-4286-851b-7dc200a5c58d)
+![Screenshot (225)](https://github.com/amandavid0032/Web-Development/assets/86879390/5d333f0c-d9fb-4ad0-a0ce-e0d140f89138)
 ![Screenshot (224)](https://github.com/amandavid0032/Web-Development/assets/86879390/77c850f7-1e2e-47a5-9fe9-6af5c7d6f37b)
+---
+## 📘 Handling Event Listener And  Implementation The Game Logic
+```javascript
+document.querySelector('.check').addEventListener('click',function(){
+console.log(document.querySelector('.guess').value);
+document.querySelector('.message').textcontent='Corret Number';
+})
+
+// so in this function document.querySelector('.check') . operator is used for select the class and addEent is used for perform the event on specifc class And .textcontent is used to outoput in where you perfrom with the help of class  
+```
+```javascript
+// know we add a guess number in this code every time when the user predict the number its garneted a  new random number
+
+const Secretnumber=Match.trunc(Match.random()* 20)+1;  // output Match random give a random number every time in between 1 to 20 a and soo many (1.727543074566893) it is a method And Trunc convert decimal numbers into Number.
+
+//Now it time for logical based of the code 
+if(!guess){
+ }
+
+```
 
 
 
