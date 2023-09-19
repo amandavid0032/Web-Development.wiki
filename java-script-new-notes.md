@@ -98,13 +98,51 @@ document.querySelector('.message').textcontent='Corret Number';
 ```
 ```javascript
 // know we add a guess number in this code every time when the user predict the number its garneted a  new random number
+//  For Random Number we use Match.random()*20 method it give random number every time between 0 to 20 and
+// soo on and random give a number in Decemail and convert to decemail into number we use trunc method
+const scretNumber = Math.trunc(Math.random() * 20) + 1;
+let score = 20;
+let highscore = 0;
 
-const Secretnumber=Match.trunc(Match.random()* 20)+1;  // output Match random give a random number every time in between 1 to 20 a and soo many (1.727543074566893) it is a method And Trunc convert decimal numbers into Number.
+// Message function
+let displayMessage = function (message) {
+  document.querySelector(".message").textContent = message;
+};
+// Event code where the code is start
+document.querySelector(".check").addEventListener("click", function () {
+  const guess = Number(document.querySelector(".guess").value);
+  console.log(guess, typeof guess);
 
-//Now it time for logical based of the code 
-if(!guess){
+  //if  there is no input in field
+  if (!guess) {
+    displayMessage("No number");
+  }
 
- }
+  //when palyar guess the right number
+  else if (guess === scretNumber) {
+    displayMessage("Congurets its Right Number");
+    score++;
+    document.querySelector(".number").textContent = scretNumber;
+    document.querySelector("body").style.backgroundColor = "Green";
+  }
+
+  // High socre
+  if (score > highscore) {
+    highscore = score;
+    document.querySelector(".highscore").textContent = highscore;
+  }
+  // If guess is wrong
+  else if (guess !== scretNumber) {
+    if (score > 1) {
+      displayMessage(guess > scretNumber ? "number to high" : " To low");
+      score--;
+      document.querySelector(".score").textContent = score;
+    } else {
+      displayMessage("you Lost the game");
+      document.querySelector(".score").textContent = 0;
+    }
+  }
+});
 
 ```
 
