@@ -100,7 +100,7 @@ document.querySelector('.message').textcontent='Corret Number';
 // know we add a guess number in this code every time when the user predict the number its garneted a  new random number
 //  For Random Number we use Match.random()*20 method it give random number every time between 0 to 20 and
 // soo on and random give a number in Decemail and convert to decemail into number we use trunc method
-const scretNumber = Math.trunc(Math.random() * 20) + 1;
+let scretNumber = Math.trunc(Math.random() * 20) + 1;
 let score = 20;
 let highscore = 0;
 
@@ -144,6 +144,16 @@ document.querySelector(".check").addEventListener("click", function () {
   }
 });
 
+// Again Button 
+document.querySelector('.again').addEventListener('click',function(){
+  score =20;
+  scretNumber =Math.trunc(Math.random()*20)+1;
+  displayMessage('Start Guessing...');
+  document.querySelector('.score').textcontent =score;
+  document.querySelector('.number').textContent='?';
+  document.querySelector('.guess').textContent='';
+  document.querySelector('body').style.backgroundColor=' #333';
+})
 ```
 
 
