@@ -155,7 +155,33 @@ document.querySelector('.again').addEventListener('click',function(){
   document.querySelector('body').style.backgroundColor=' #333';
 })
 ```
+---
+## 📘 This Keyword 
+**this keyword/variable**: Special variable that is created for every execution context (every function). Takes the value of (point to) the "owner" of the function in which this keyword is used.<br>
+this is Not static. it depends on the how the function is called, and it's value is only assigned when the function actually called.
 
+**Method** this=<object that is called the method>.<br>
+**Simple Function call** this =undefined <br>
+**Arrow Function** this  =<this surrounding function(lexical this) > arrow function don't get own this.<br>
+**Event Listener** this=<DOM element that the handler is attached to> 
+```javascript
+'use strict';
+console.log(this); // "this" is defined in this 
+
+function call(birthyear){
+    console.log(2010-birthyear);
+    console.log(this); // "this" is not defined in this function
+
+}
+call(200);
+
+function Person(name) {
+  this.name = name;
+}
+
+const person1 = Person('Alice'); // Error in strict mode, "this" is undefined
+
+```
 
 
 
