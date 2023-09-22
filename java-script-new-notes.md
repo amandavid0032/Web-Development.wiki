@@ -181,6 +181,11 @@ function Person(name) {
 
 const person1 = Person('Alice'); // Error in strict mode, "this" is undefined
 
+const name=f=>{
+  console.log(2020-f);
+console.log(this);
+}
+name(2010);
 ```
 
 
