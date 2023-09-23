@@ -199,6 +199,8 @@ aman.call(); //In this keyword represemt to the aman
 
 ```
 ---
+## 📘 Primitives vs. object
+![Screenshot (229)](https://github.com/amandavid0032/Web-Development/assets/86879390/b2e70432-19c8-4125-8a2f-329acf3b4c3f)
 
 
 
