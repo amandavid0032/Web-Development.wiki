@@ -89,14 +89,6 @@ Dom is stand for **Document object model** Structured representation Of Html Doc
 ---
 ## 📘 Handling Event Listener And  Implementation The Game Logic
 ```javascript
-document.querySelector('.check').addEventListener('click',function(){
-console.log(document.querySelector('.guess').value);
-document.querySelector('.message').textcontent='Corret Number';
-})
-
-// so in this function document.querySelector('.check') . operator is used for select the class and addEent is used for perform the event on specifc class And .textcontent is used to outoput in where you perfrom with the help of class  
-```
-```javascript
 // know we add a guess number in this code every time when the user predict the number its garneted a  new random number
 //  For Random Number we use Match.random()*20 method it give random number every time between 0 to 20 and
 // soo on and random give a number in Decemail and convert to decemail into number we use trunc method
@@ -109,7 +101,7 @@ let displayMessage = function (message) {
   document.querySelector(".message").textContent = message;
 };
 // Event code where the code is start
-document.querySelector(".check").addEventListener("click", function () {
+document.querySelector(".check").addEventListener("click", function () { // for Event addEvent is used
   const guess = Number(document.querySelector(".guess").value);
   console.log(guess, typeof guess);
 
@@ -160,10 +152,11 @@ document.querySelector('.again').addEventListener('click',function(){
 **this keyword/variable**: Special variable that is created for every execution context (every function). Takes the value of (point to) the "owner" of the function in which this keyword is used.<br>
 this is Not static. it depends on the how the function is called, and it's value is only assigned when the function actually called.
 
-**Method** this=<object that is called the method>.<br>
+**Method** this=object that is called the method.<br>
 **Simple Function call** this =undefined <br>
 **Arrow Function** this  =<this surrounding function(lexical this) > arrow function don't get own this.<br>
-**Event Listener** this=<DOM element that the handler is attached to> 
+**Regular Function** this is undefine when this is in side a method and inside a regular function call which this is clearly is that this keyword is undefine <br>
+**Event Listener** this=DOM element that the handler is attached to
 ```javascript
 'use strict';
 console.log(this); // "this" is defined in this 
@@ -181,12 +174,31 @@ function Person(name) {
 
 const person1 = Person('Alice'); // Error in strict mode, "this" is undefined
 
-const name=f=>{
+//Arrow Function 
+const name=f=>{ //arrow function has no it's own this keyword it's use lexical environment this keyword
   console.log(2020-f);
 console.log(this);
 }
 name(2010);
 ```
+```javascript
+
+const name = {
+  year: 2000,
+  call: function () {
+    console.log(this);
+    console.log(2020 - this.year);
+  },
+};
+name.call(); //In this keyword represenrt to name 
+const aman = {
+  year: 2017,
+};
+aman.call = name.call;
+aman.call(); //In this keyword represemt to the aman 
+
+```
+---
 
 
 
