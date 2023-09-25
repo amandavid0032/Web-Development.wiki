@@ -219,7 +219,7 @@ const davidafter=david;
 davidafter.lastname='david';
 console.log(davidafter); 
 
-//copy of the object 
+//copy of the object and but it can't access the  
 const aman={
   firstname:'aman',
   lastname:'David',
