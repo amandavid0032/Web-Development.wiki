@@ -201,6 +201,39 @@ aman.call(); //In this keyword represemt to the aman
 ---
 ## 📘 Primitives vs. object
 ![Screenshot (229)](https://github.com/amandavid0032/Web-Development/assets/86879390/b2e70432-19c8-4125-8a2f-329acf3b4c3f)
+```javascript
+// primitive value which contain single value 
+let name='david';
+const aname=name;
+name='aman';
+console.log(name,aname);
+
+
+//object Wich contain multiple values
+const david={
+  firstname:'aman',
+  lastname:'kondal',
+  age:22,
+}
+const davidafter=david;
+davidafter.lastname='david';
+console.log(davidafter); 
+
+//copy of the object 
+const aman={
+  firstname:'aman',
+  lastname:'David',
+  age:'23',
+  family:['aman','david','deep']
+}
+
+const fname=Object.assign({},aman);
+fname.lastname='aman';
+aman.family.push('vishal')
+aman.family.push('simgh')
+console.log('before change',aman)
+console.log('after change',fname)
+```
 
 
 
