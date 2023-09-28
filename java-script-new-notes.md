@@ -234,6 +234,35 @@ aman.family.push('simgh')
 console.log('before change',aman)
 console.log('after change',fname)
 ```
+---
+## 📘 Destructuring
+ Destructuring is a feature in JavaScript that allows you to extract values from objects or arrays and assign them to variables in a more concise and convenient way. <br>
+**1. Example-->Array**
+```javascript
+const resturent={
+    name:'India Resturent',
+    location:'Punjab chandighar,sec 13 near awm park',
+    category:['Punjabi','chines','veg','non-veg'],
+    startmenu:['breakfast','lunch','dinner'],
+    mainMenu:['pizza','pasta','rita'],
+    oder: function(startindex,mainIndex){
+        return[this.category[startindex],this.startmenu[mainIndex]]
+    }
+};
+let [first, ,second]=resturent.category
+console.log(first,second);
+
+//switching variables
+const temp =first;
+first=second;
+second=temp;
+console.log(first,second);
+
+//Receving to value from a function
+const[startindex,mainIndex]=resturent.oder(2,0);
+console.log(startindex,mainIndex);
+```
+
 
 
 
