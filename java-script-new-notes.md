@@ -234,10 +234,10 @@ aman.family.push('simgh')
 console.log('before change',aman)
 console.log('after change',fname)
 ```
----
+--- 
 ## 📘 Destructuring
  Destructuring is a feature in JavaScript that allows you to extract values from objects or arrays and assign them to variables in a more concise and convenient way. <br>
-**1. Example-->Array**
+**1. Example --> Array**= The Oder is Element  matter in this 
 ```javascript
 const resturent={
     name:'India Resturent',
@@ -249,8 +249,8 @@ const resturent={
         return[this.category[startindex],this.startmenu[mainIndex]]
     }
 };
-let [first, ,second]=resturent.category
-console.log(first,second);
+let [first, ,Third]=resturent.category          // In this the oder is matter if we don't want to access the second element we just need to don't write that element.
+console.log(first,Third);                   
 
 //switching variables
 const temp =first;
@@ -262,6 +262,7 @@ console.log(first,second);
 const[startindex,mainIndex]=resturent.oder(2,0);
 console.log(startindex,mainIndex);
 ```
+**2. Example --> Object Destructuring:** In object Oder of Element is don't matter
 
 
 
