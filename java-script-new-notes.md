@@ -263,6 +263,81 @@ const[startindex,mainIndex]=resturent.oder(2,0);
 console.log(startindex,mainIndex);
 ```
 **2. Example --> Object Destructuring:** In object Oder of Element is don't matter
+```javascript
+"use strict";
+const resturent = {
+  name: "India Resturent",
+  location: "Punjab chandighar,sec 13 near awm park",
+  category: ["Punjabi", "chines", "veg", "non-veg"],
+  startmenu: ["breakfast", "lunch", "dinner"],
+  mainMenu: ["pizza", "pasta", "rita"],
+  openingHours: {
+    thu: {
+      open: 12,
+      close: 7,
+    },
+    fri: {
+      open: 12,
+      close: 7,
+    },
+    satu: {
+      open: 12,
+      close: 7,
+    },
+    sunday: {
+      open: 12,
+      close: 7,
+    },
+    mon: {
+      open: 12,
+      close: 7,
+    },
+  },
+  oder: function (startindex, mainIndex) {
+    return [this.category[startindex], this.startmenu[mainIndex]];
+  },
+
+  oderDelivery: function ({ startindex, mainIndex, time, adress }) {
+    console.log(`oder resived! ${this.startmenu[startindex]} and ${this.mainMenu[mainIndex]} adress ${adress}`);  }
+};
+
+
+resturent.oderDelivery({
+  time: "22.30",
+  adress: "punab patiala",
+  mainIndex: 2,
+  startindex: 1,
+});
+
+//Destructing the object
+const { name, openingHours, category } = resturent;
+console.log(name, openingHours, category);
+
+const { name: resutrentname, openingHours: hours } = resturent;
+console.log(resutrentname, hours);
+
+//Default values
+const { menu = [], startmenu: start = [] } = resturent;
+console.log(menu, start);
+
+//Mutating variables
+let a = 222;
+let b = 444;
+let c = 345;
+const obj = {
+  a: 1,
+  b: 2,
+  c: 3,
+};
+({ a, b, c } = obj);
+console.log(a, b, c);
+
+//Nested Objects
+const {
+  fri: { open, close },
+} = openingHours;
+console.log(open, close);
+```
 
 
 
