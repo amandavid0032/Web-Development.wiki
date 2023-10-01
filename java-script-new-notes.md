@@ -264,6 +264,7 @@ console.log(startindex,mainIndex);
 ```
 **2. Example --> Object Destructuring:** In object Oder of Element is don't matter
 ```javascript
+
 "use strict";
 const resturent = {
   name: "India Resturent",
