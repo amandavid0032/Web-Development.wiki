@@ -367,12 +367,36 @@ const iterables = [
   prompt("ingredient 3?"),
 ];
 console.log(iterables);
-
-
 ```
+---
+## 📘 Rest Pattern
+```javascript
+
+//array because it make a varibale a,b and the other remaning element of the array putt into the new Array  
+//Rest because it is on the Right side of the = operator
+const [a,b,...other]=[1,2,3,4,5,6,7,'Aman'];
+console.log(a,b,other)
+
+// add new Ingredient and then other are create new array 
+resturent.oderPiza('mashroom','onain','corn','pinner','cicken');
+resturent.oderPiza('mashrom');
 
 
+const add=function(...number){
+  let sum=0;
+  for(let i = 0; i < number.length;i++)
+  sum +=number[i];
+  console.log(sum);
+};
+add(2,3);
+add(5,7,6,8);
+add(8,2,5,7,23,45);
 
+const x = [100,50,200];
+add(...x);
+```
+---
+## 📘 
  
 
 
