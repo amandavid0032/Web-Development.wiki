@@ -264,7 +264,6 @@ console.log(startindex,mainIndex);
 ```
 **2. Example --> Object Destructuring:** In object Oder of Element is don't matter
 ```javascript
-
 "use strict";
 const resturent = {
   name: "India Resturent",
@@ -301,8 +300,6 @@ const resturent = {
   oderDelivery: function ({ startindex, mainIndex, time, adress }) {
     console.log(`oder resived! ${this.startmenu[startindex]} and ${this.mainMenu[mainIndex]} adress ${adress}`);  }
 };
-
-
 resturent.oderDelivery({
   time: "22.30",
   adress: "punab patiala",
@@ -339,7 +336,40 @@ const {
 } = openingHours;
 console.log(open, close);
 ```
+---
+## 📘 The Spread Operator(...)
+ The spread operator (...) is a powerful and versatile feature in JavaScript. It can be used in various contexts to perform different operations, such as spreading elements from an iterable, copying arrays or objects, and more.
+```javascript
+//array
+//You can use the spread operator to "spread" the elements of an iterable (like an array or string) into another array or function argument.
+const arr=[1,2,3,4,5];
+console.log(...arr); //You can also make a sallow copy of an array
+const newarr=[...arr,8,6,6,64,34]; 
+console.log(newarr);
+// add new value in array
+const newMenu=[...resturent.mainMenu,'Aman'];
+console.log(newMenu);
 
+//copy array 2 or marging
+const newa=[...resturent.mainMenu,...resturent.startmenu];
+console.log(newa);
+
+// Iterables: Array,Strngs,maps,sets.Not Objects.
+const str = "Aman David";
+const latter = [...str, "", "j", "o"];
+console.log(latter);
+console.log(...str);
+
+const iterables = [
+  prompt("let's make pasta! ingredient 1?"),
+
+  prompt("ingredient 2?"),
+  prompt("ingredient 3?"),
+];
+console.log(iterables);
+
+
+```
 
 
 
