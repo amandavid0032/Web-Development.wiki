@@ -396,7 +396,48 @@ const x = [100,50,200];
 add(...x);
 ```
 ---
-## 📘 
+## 📘 New Way to write a Function
+```javascript
+//also Write an object outside of the object and access in side the object
+odds= {
+  team1: 1.33,
+  x: 3.25,
+  team2: 6.5,
+};
+const game = {
+  team1: "Fcb",
+  team2: "Real Madrid",
+  players: [
+    [
+      "Lionel Messi",
+      "Xavi Hernandez",
+      "Andres Iniesta",
+      "Carles Puyol",
+      "Ronaldinho",
+      "Samuel Eto'o",
+      "Pep Guardiola",
+      "Dani Alves",
+      "Deco",
+      "Rivaldo",
+      "zaltan",
+    ],
+  ],
+  score: "4:0",
+  scored: ["Messi", "Messi", "Zaltan", "xavi"],
+  date: "Nov 9Th,2015",
+  odds,  // outside of the object
+};
+
+// Give full list of array
+const item=[...game.players];
+for(let list of item.entries() )
+ console.log(...list);
+
+
+ for(const[i,el]of item.entries()){
+  console.log(`${i+1}:${el}`);
+ }
+```
  
 
 
