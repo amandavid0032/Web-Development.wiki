@@ -438,6 +438,16 @@ for(let list of item.entries() )
   console.log(`${i+1}:${el}`);
  }
 ```
+---
+## 📘 Other data-structure (ES6)
+* A collection of unique values, so that means that a set can never have any duplicates. (its kind of array not exactly array)<br>
+* Actual use is to remove duplicate values from arrays.<br>
+* In set order does not matter, hence we cannot access values by using index. only use to check the values exist or not.
+Set are iterable.
+```javascript
+
+```
+
  
 
 
