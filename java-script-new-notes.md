@@ -235,220 +235,60 @@ console.log('before change',aman)
 console.log('after change',fname)
 ```
 --- 
-## 📘 Destructuring
- Destructuring is a feature in JavaScript that allows you to extract values from objects or arrays and assign them to variables in a more concise and convenient way. <br>
-**1. Example --> Array**= The Oder is Element  matter in this 
+## 📘 Destructuring(on Array and Object)
+* Destructuring is used to Destructure the values
+* Major Differnec beteen Object And Array Destructuring is Order matter in array Destructuring but in Object only name
+* Rest Operator is used for get all values and always use at the end
+1. Array Destructuring
+* Oder Matter
 ```javascript
 const resturent={
-    name:'India Resturent',
-    location:'Punjab chandighar,sec 13 near awm park',
-    category:['Punjabi','chines','veg','non-veg'],
-    startmenu:['breakfast','lunch','dinner'],
-    mainMenu:['pizza','pasta','rita'],
-    oder: function(startindex,mainIndex){
-        return[this.category[startindex],this.startmenu[mainIndex]]
-    }
+  name:'India Resturent',
+   category:['Punjabi','chines','veg','non-veg'],
 };
-let [first, ,Third]=resturent.category          // In this the oder is matter if we don't want to access the second element we just need to don't write that element.
+let [first,Third]=resturent.category; //output Punjabi,chines  
+let [first, ,Third]=resturent.category // output punjabi,veg 
 console.log(first,Third);                   
-
-//switching variables
-const temp =first;
-first=second;
-second=temp;
-console.log(first,second);
-
-//Receving to value from a function
-const[startindex,mainIndex]=resturent.oder(2,0);
-console.log(startindex,mainIndex);
 ```
-**2. Example --> Object Destructuring:** In object Oder of Element is don't matter
+* Simple Example
 ```javascript
-"use strict";
+// Main Problem with out destructuring
+const array = [1, 2, 3];
+const first = array[0];
+const second = array[1];
+const third = array[2];
+
+// Solution
+const array = [1, 2, 3];
+const [first, second, third] = array;
+```
+* Swaping Two Number
+```javascript
+let a = 10;
+let b = 20;
+[b, a] = [a, b];
+```
+* Destructing Nested Array
+```javascript
+const array = [1, 2, [3, 4]];
+const [first, second, [three, four]] = array;
+console.log(three);
+```
+* Default Value
+```javascript
+const array = [1, 2];
+const [first = 1, second = 2, three = 3] = array;
+console.log(three);
+```
+* Object Destructuring
+```javascript
 const resturent = {
-  name: "India Resturent",
+  resturentName: "India Resturent",
   location: "Punjab chandighar,sec 13 near awm park",
-  category: ["Punjabi", "chines", "veg", "non-veg"],
+  category: ["Punjabi",'South', "chines", "veg", "non-veg"],
   startmenu: ["breakfast", "lunch", "dinner"],
   mainMenu: ["pizza", "pasta", "rita"],
-  openingHours: {
-    thu: {
-      open: 12,
-      close: 7,
-    },
-    fri: {
-      open: 12,
-      close: 7,
-    },
-    satu: {
-      open: 12,
-      close: 7,
-    },
-    sunday: {
-      open: 12,
-      close: 7,
-    },
-    mon: {
-      open: 12,
-      close: 7,
-    },
-  },
-  oder: function (startindex, mainIndex) {
-    return [this.category[startindex], this.startmenu[mainIndex]];
-  },
-
-  oderDelivery: function ({ startindex, mainIndex, time, adress }) {
-    console.log(`oder resived! ${this.startmenu[startindex]} and ${this.mainMenu[mainIndex]} adress ${adress}`);  }
-};
-resturent.oderDelivery({
-  time: "22.30",
-  adress: "punab patiala",
-  mainIndex: 2,
-  startindex: 1,
-});
-
-//Destructing the object
-const { name, openingHours, category } = resturent;
-console.log(name, openingHours, category);
-
-const { name: resutrentname, openingHours: hours } = resturent;
-console.log(resutrentname, hours);
-
-//Default values
-const { menu = [], startmenu: start = [] } = resturent;
-console.log(menu, start);
-
-//Mutating variables
-let a = 222;
-let b = 444;
-let c = 345;
-const obj = {
-  a: 1,
-  b: 2,
-  c: 3,
-};
-({ a, b, c } = obj);
-console.log(a, b, c);
-
-//Nested Objects
-const {
-  fri: { open, close },
-} = openingHours;
-console.log(open, close);
+}
+const{resturentName,location,startmenu}=resturent;
+console.log(resturentName,location,startmenu);
 ```
----
-## 📘 The Spread Operator(...)
- The spread operator (...) is a powerful and versatile feature in JavaScript. It can be used in various contexts to perform different operations, such as spreading elements from an iterable, copying arrays or objects, and more.
-```javascript
-//array
-//You can use the spread operator to "spread" the elements of an iterable (like an array or string) into another array or function argument.
-const arr=[1,2,3,4,5];
-console.log(...arr); //You can also make a sallow copy of an array
-const newarr=[...arr,8,6,6,64,34]; 
-console.log(newarr);
-// add new value in array
-const newMenu=[...resturent.mainMenu,'Aman'];
-console.log(newMenu);
-
-//copy array 2 or marging
-const newa=[...resturent.mainMenu,...resturent.startmenu];
-console.log(newa);
-
-// Iterables: Array,Strngs,maps,sets.Not Objects.
-const str = "Aman David";
-const latter = [...str, "", "j", "o"];
-console.log(latter);
-console.log(...str);
-
-const iterables = [
-  prompt("let's make pasta! ingredient 1?"),
-
-  prompt("ingredient 2?"),
-  prompt("ingredient 3?"),
-];
-console.log(iterables);
-```
----
-## 📘 Rest Pattern
-```javascript
-
-//array because it make a varibale a,b and the other remaning element of the array putt into the new Array  
-//Rest because it is on the Right side of the = operator
-const [a,b,...other]=[1,2,3,4,5,6,7,'Aman'];
-console.log(a,b,other)
-
-// add new Ingredient and then other are create new array 
-resturent.oderPiza('mashroom','onain','corn','pinner','cicken');
-resturent.oderPiza('mashrom');
-
-
-const add=function(...number){
-  let sum=0;
-  for(let i = 0; i < number.length;i++)
-  sum +=number[i];
-  console.log(sum);
-};
-add(2,3);
-add(5,7,6,8);
-add(8,2,5,7,23,45);
-
-const x = [100,50,200];
-add(...x);
-```
----
-## 📘 New Way to write a Function
-```javascript
-//also Write an object outside of the object and access in side the object
-odds= {
-  team1: 1.33,
-  x: 3.25,
-  team2: 6.5,
-};
-const game = {
-  team1: "Fcb",
-  team2: "Real Madrid",
-  players: [
-    [
-      "Lionel Messi",
-      "Xavi Hernandez",
-      "Andres Iniesta",
-      "Carles Puyol",
-      "Ronaldinho",
-      "Samuel Eto'o",
-      "Pep Guardiola",
-      "Dani Alves",
-      "Deco",
-      "Rivaldo",
-      "zaltan",
-    ],
-  ],
-  score: "4:0",
-  scored: ["Messi", "Messi", "Zaltan", "xavi"],
-  date: "Nov 9Th,2015",
-  odds,  // outside of the object
-};
-
-// Give full list of array
-const item=[...game.players];
-for(let list of item.entries() )
- console.log(...list);
-
-
- for(const[i,el]of item.entries()){
-  console.log(`${i+1}:${el}`);
- }
-```
----
-## 📘 Other data-structure (ES6)
-* A collection of unique values, so that means that a set can never have any duplicates. (its kind of array not exactly array)<br>
-* Actual use is to remove duplicate values from arrays.<br>
-* In set order does not matter, hence we cannot access values by using index. only use to check the values exist or not.
-Set are iterable.
-```javascript
-
-```
-
- 
-
-
- 
