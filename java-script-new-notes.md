@@ -280,7 +280,8 @@ const array = [1, 2];
 const [first = 1, second = 2, three = 3] = array;
 console.log(three);
 ```
-* Object Destructuring
+2. Object Destructuring
+* First way to destructuring
 ```javascript
 const resturent = {
   resturentName: "India Resturent",
@@ -291,4 +292,97 @@ const resturent = {
 }
 const{resturentName,location,startmenu}=resturent;
 console.log(resturentName,location,startmenu);
+```
+* Aliase name
+```javascript
+const obj = {
+    firstname: "Aman",
+    lastname: "David",
+    phone: "9914765766",
+    address: {
+        street: 3,
+        houseNo: "24"
+    }
+}
+
+const { firstname: first, lastname: last } = obj;
+console.log(first,last);
+```
+* Nested Object
+```javascript
+const obj = {
+    firstname: "Aman",
+    lastname: "David",
+    phone: "9914765766",
+    address: {
+        street: 3,
+        houseNo: "24"
+    }
+}
+const { firstname, lastname, address: { street } } = obj;
+console.log(street);
+const { firstname, lastname, address: { street } } = obj;
+console.log(first);
+```
+* Providing Default Value (even values does not exist we can provide default value)
+```javascript
+const obj = {
+    firstname: "aman",
+    lastname: "david",
+    phone: "9914765766",
+    address: {
+        street: 24,
+        houseNo: "301"
+    }
+}
+const { job = "Frontend Engineer" } = obj;
+console.log(job);
+```
+* Using Rest Operator for getting other values
+```javascript
+const resturent = {
+  name: "India Resturent",
+  location: "Punjab chandighar,sec 13 near awm park",
+  category: ["Punjabi", "chines", "veg", "non-veg"],
+  startmenu: ["breakfast", "lunch", "dinner"],
+  mainMenu: ["pizza", "pasta", "rita"],
+  openingHours: {
+  mon: {
+      open: 12,
+      close: 7,
+    },
+    tue: {
+      open: 12,
+      close: 7,
+    },
+    wed: {
+      open: 12,
+      close: 7,
+    },
+    thu: {
+      open: 12,
+      close: 7,
+    },
+  },
+offer:{
+  combo:2000,
+  family:3000,
+  unlimited:5000,
+}
+};
+const{name,openingHours:{mon},offer:{unlimited},...other}=resturent
+console.log(name,mon,unlimited,other);
+```
+* Mutating variables
+```javascript
+let a = 222;
+let b = 444;
+let c = 345;
+const obj = {
+  a: 1,
+  b: 2,
+  c: 3,
+};
+({ a, b, c } = obj);
+console.log(a, b, c); //1,2,3
 ```
