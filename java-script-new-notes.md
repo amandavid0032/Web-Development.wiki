@@ -392,10 +392,20 @@ console.log(a, b, c); //1,2,3
 * Basically use to expand an array into all its elements,so basically unpacking all the array element at one.
 * Spread operators work with both **iterables** and objects  
 * All the data structures in Javascript are iterables eg arrays, strings, maps, sets but Not Objects . 
+* Spread operator is only used when building an array or when we pass values into a function
 * Spread operator do this
 ```javascripts
 const arr = [1, 2, 3];
 console.log(..arr)  // (1, 2, 3)
+```
+* Iterables
+```javascript
+const varibale='Aman David';
+const latter=[...varibale,'','Kondal'];
+console.log(latter); // ['A', 'm', 'a', 'n', ' ', 'D', 'a', 'v', 'i', 'd', '', 'Kondal'] each latter of string element expend it.
+
+console.log(`${...varibale} hello`); //error because it is not a place where we expects multple vales sperated by a comma
+// only work when we pass an arrguments into function or when we build an new array
 ```
 * Problem why we use Spread operator
 ```javascript
