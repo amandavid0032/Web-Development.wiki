@@ -236,9 +236,11 @@ console.log('after change',fname)
 ```
 --- 
 ## 📘 Destructuring(on Array and Object)
+* Destructuring is a feature that is used for unpacking values from the object and array into separate variables
+* Into other word destructuring is break complex data-structure down into smaller data structure like a variable
 * Destructuring is used to Destructure the values
 * Major Differnec beteen Object And Array Destructuring is Order matter in array Destructuring but in Object only name
-* Rest Operator is used for get all values and always use at the end
+* Rest Operator is used for get all values and always use at the end  
 1. Array Destructuring
 * Oder Matter
 ```javascript
