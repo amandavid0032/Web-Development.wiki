@@ -388,3 +388,36 @@ const obj = {
 ({ a, b, c } = obj);
 console.log(a, b, c); //1,2,3
 ```
+## 📘 Spread Operator
+* Basically use to expand an array into all its elements,so basically unpacking all the array element at one.
+* Spread operators work with both **iterables** and objects  
+* All the data structures in Javascript are iterables eg arrays, strings, maps, sets but Not Objects . 
+* Spread operator do this
+```javascripts
+const arr = [1, 2, 3];
+console.log(..arr)  // (1, 2, 3)
+```
+* Problem why we use Spread operator
+```javascript
+// Problem
+const arr = [7, 8, 6];
+const badNewArr = [1, 2, arr[0], arr[1], arr[2]];
+console.log(badNewArr); //[1, 2, 7, 8, 6]
+
+// Solution (creating new array)
+const arr = [7, 8, 6];
+const badNewArr = [1, 2, arr[0], arr[1], arr[2]];
+console.log(badNewArr); //[1, 2, 7, 8, 6]
+
+// Solution (creating new object)
+const obj = {first : 'Aman'}
+const obj1 = {...obj, last : 'David'}
+console.log(obj1);
+```
+* Join 2 Array
+```javascript 
+const arr=[1,2,3,4,5,6];
+const newArr=['Aman','Dav',9];
+console.log(...arr,...newArr); // output 1 2 3 4 5 6 'Aman' 'Dav' 9
+```
+---
