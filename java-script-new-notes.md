@@ -431,3 +431,107 @@ const newArr=['Aman','Dav',9];
 console.log(...arr,...newArr); // output 1 2 3 4 5 6 'Aman' 'Dav' 9
 ```
 ---
+## 📘 Rest Operator
+* The spread operator is to unpack an array while rest operator is to pack elements into an array
+* For Arrays 
+```javascript
+// spread because on right side of =
+const arr = [1, 2, ...[3, 4]];
+
+// Rest because on the left side of =
+const [a, b, ...others] = [1, 2, 3, 4, 5];
+console.log(a, b, others);
+```
+* For Objects
+```javascript
+let obj = { first: 'Deepu', last: 'Singh', phone: '9915099247' };
+const { first, ...others } = obj
+console.log(first);
+console.log(others);
+```
+* For Function
+```javascript
+function sum(...numbers) {
+     // its now array
+    console.log(numbers);
+}
+sum(1, 2, 3, 4, 5, 6, 7, 8, 9);
+```
+```javascript
+
+function test (...variable){
+ const [newVariable,...other]=variable;
+  console.log(newVariable,other)
+}
+test(1,2,3,4,5,6);
+```
+---
+## 📘Short Circuit
+* OR Operator (||) : it will return true value always
+```javascript
+undefined || null || '' || false || 0 || 'Hello' || 23  // 'Hello'
+false || 'hello' || 'aman' || 23   // hello
+'test' || 'ok'  // test
+'' || 'ok'  // ok
+```
+* AND Operator (&&) : it will return false value if the first value is false, it works opposite to OR Operator
+```javascript
+0 && 'jonas'    // 0
+1 && 'Aman'    // Aman
+true && 0 && '' && hello   //0
+'hello' && 23 && null && 'jonas'    // null
+```
+---
+## 📘 Nullis
+* Only check null or undefined value
+* Not include 0 (zero) or "" (empty string)
+```javascript
+const test = 0;
+console.log(test || 'Hello');   // hello
+
+// Nullish : null and undefined (Not 0 or '')
+console.log(test ?? 'Hello');   // 0
+```
+---
+## 📘 Enhanced Object
+* "Enhanced Object Literals" in JavaScript, which is a feature introduced in ECMAScript 6 (ES6).
+*  Enhanced Object Literals provide a more concise way to define and work with objects. 
+* Method Definitions:
+```javascript
+
+const myObject = {
+  myMethod() {   //also Wrtie a Function lie this in object
+    // Method implementation
+  }
+};
+```
+* Computed Property Names:
+```javascript
+const weekend=['mon','tue','wed','thur','fri','satu','sun'];   //write a property name outside the object and access in side
+const offer={              //Also write a object outside the object and access inside 
+  combo:2000,
+  family:3000,
+  unlimited:5000,
+}
+const resturent = {
+  name: "India Resturent",
+  location: "Punjab chandighar,sec 13 near awm park",
+  category: ["Punjabi", "chines", "veg", "non-veg"],
+  startmenu: ["breakfast", "lunch", "dinner"],
+  mainMenu: ["pizza", "pasta", "rita"],
+  openingHours: {
+  [weekend[0]]:{
+      open: 12,
+      close: 7,
+    },
+    [weekend[1]]: {
+      open: 12,
+      close: 7,
+    },
+},
+offer
+};
+
+const { name, openingHours, offer: { unlimited }, ...other } = resturent;
+console.log(name, openingHours[weekend[0]], unlimited, other);
+```
