@@ -507,7 +507,7 @@ const myObject = {
 ```
 * Computed Property Names:
 ```javascript
-const weekend=['mon','tue','wed','thur','fri','satu','sun'];   //write a property name outside the object and access in side
+const weekend=['mon','tue','wed','thur','fri','satu','sun'];   //write a (array) property name outside the object and access in side
 const offer={              //Also write a object outside the object and access inside 
   combo:2000,
   family:3000,
@@ -535,3 +535,34 @@ offer
 const { name, openingHours, offer: { unlimited }, ...other } = resturent;
 console.log(name, openingHours[weekend[0]], unlimited, other);
 ```
+---
+## 📘 Other Data-structure (ES6)
+1.**Set:**
+* A collection of unique values, so that means that a set can never have any duplicates. (its kind of array not exactly array)
+* Actual use is to remove duplicate values from arrays.
+* In set order does not matter, hence we cannot access values by using index. only use to check the values exist or not.
+* Set are iterable.
+```javascript
+
+const newSet=new Set(['aman','David','aman','David','deep','kondal']);
+
+console.log(newSet); //{'aman','David','deep','kondal'}
+
+console.log(newSet.size); // 4 It's tell the size of the the set don't include the duplicate values
+
+console.log(new Set('Aman')); //{'A','m','a','n'}
+
+console.log(newSet.has('nitick')); //false check that the value exit or not and return bollen
+
+console.log(newSet.add('amish'));// {'aman', 'David', 'deep', 'kondal', 'amish'} add 
+
+newSet.delete('aman'); //{'David', 'deep', 'kondal', 'amish'} Delete
+
+newSet.clear('aman'); // {size:0} Delete all the values in set 
+
+// Actual Real Example of Set
+const oderSet=new Set(['aman','David','aman','David','deep','kondal']); 
+const set=[...new Set(oderSet)]; // also use the spread operator
+console.log(set);  // ['aman', 'David', 'deep', 'kondal'] create a array
+```
+2.**Maps:**
