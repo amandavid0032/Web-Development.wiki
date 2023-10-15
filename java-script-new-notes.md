@@ -552,12 +552,15 @@ console.log(newSet.size); // 4 It's tell the size of the the set don't include t
 
 console.log(new Set('Aman')); //{'A','m','a','n'}
 
+//Checking for Key Existence:
 console.log(newSet.has('nitick')); //false check that the value exit or not and return bollen
 
 console.log(newSet.add('amish'));// {'aman', 'David', 'deep', 'kondal', 'amish'} add 
 
+//Removing Key-Value Pairs:
 newSet.delete('aman'); //{'David', 'deep', 'kondal', 'amish'} Delete
 
+//Clearing the Set
 newSet.clear('aman'); // {size:0} Delete all the values in set 
 
 // Actual Real Example of Set
@@ -566,3 +569,54 @@ const set=[...new Set(oderSet)]; // also use the spread operator
 console.log(set);  // ['aman', 'David', 'deep', 'kondal'] create a array
 ```
 2.**Maps:**
+* its like Objects but the major difference is that, in objects the keys are basically always strings, but in maps we can have any type of key. it could even be objects, or arrays or other maps.
+```javascript
+// 1. Creating Map in this way
+
+const rest = new Map()  // always create empty map here
+rest.set('name', 'Aman');
+rest.set(1, 'web-developer');
+rest.set(true, 'apple')
+
+
+console.log(rest.get(arr)); // array value
+console.log(rest.get(1));   //web-developer
+console.log(rest.get('1')); // undefined
+
+console.log(rest.has(true));    // true
+console.log(rest.has('test'));  // false
+
+console.log(rest.size);     // 3
+
+
+// 2. Creating Map in this way
+
+const question = new Map([
+    ['question', 'what is the best programming language in the world'],
+    [1, 'c'],
+    [2, 'java'],
+    [true, 'correct'],
+    [false, 'Try Again']
+]);
+
+console.log(question)   //  {'question' => 'what is the best programming language in the world', 1 => 'c', 2 => 'java', true => 'correct', false => 'Try Again'}
+
+ for (let [key, value] of question) {
+    console.log(key + ' : ' + value);
+}
+
+// question : what is the best programming language in the world
+// 1 : c
+// 2 : java
+// true : correct
+// false : Try Again
+
+
+// Converting into array once again
+const array = [...questions];
+```
+---
+## 📘  Source Of Data
+![arrays-vs-set-object-vs-maps](https://github.com/amandavid0032/Web-Development/assets/86879390/6700e8f3-ecb5-410c-b7bc-115cc53a10b4)
+![source-of-data](https://github.com/amandavid0032/Web-Development/assets/86879390/3a8b933f-c6b4-4c4e-a0a6-abe0ae74e296)
+
