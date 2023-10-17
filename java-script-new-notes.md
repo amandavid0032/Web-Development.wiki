@@ -619,4 +619,61 @@ const array = [...questions];
 ## 📘  Source Of Data
 ![arrays-vs-set-object-vs-maps](https://github.com/amandavid0032/Web-Development/assets/86879390/6700e8f3-ecb5-410c-b7bc-115cc53a10b4)
 ![source-of-data](https://github.com/amandavid0032/Web-Development/assets/86879390/3a8b933f-c6b4-4c4e-a0a6-abe0ae74e296)
+---
+## 📘 String & String Method
+* Method
+1. indexOf
+2. lastIndexOf
+3. slice
+4. splice
+5. includes
+6. replace
+7. toLowerCase
+8. toUpperCase
+9. split
+10. join
+11. at(1) & at(-1)
+12. padStart & padEnd
 
+* Example
+```javascript
+let firstname = "Aman David";
+
+console.log(firstname[0];)   // A
+console.log(firstname[1];)   // m
+console.log(firstname[2];)   // a
+```  
+```javascript
+console.log('I am Web Developer'[0]);   // I
+console.log('I am Web Developer'[2]);   // a
+console.log('I am Web Developer'.length);   // 18
+
+// Methods
+// 1. indexOf
+console.log('I am Web Developer'.indexOf('a'));   // 2
+console.log('I am Web Developer'.indexOf('Web')); // 5
+
+// 2. lastIndexOf
+console.log('I am Web Developer'.lastIndexOf('Web')); // 5
+console.log('I am Web Developer'.lastIndexOf('e'));   // 16
+
+// 3. slice
+console.log('I am Web Developer'.slice(3));    // m Web Developer
+console.log('I am Web Developer'.slice(3, 7)); // m We
+
+// 4. includes
+console.log('I am Web Developer'.includes('Web'));  // true
+console.log('I am Web Developer'.includes('test')); // false
+
+//Replace
+console.log('Aman David'.replace('David','Kondal')); // Aman Kondal
+
+//Trim
+
+const email='amandavid9956@gmail.com';
+const newEmail='       amandavid9956@gmail.com';
+const trimEmail=newEmail.trim();
+console.log(trimEmail);
+console.log(email);
+```
+---
