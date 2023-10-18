@@ -675,5 +675,32 @@ const newEmail='       amandavid9956@gmail.com';
 const trimEmail=newEmail.trim();
 console.log(trimEmail);
 console.log(email);
+
+// padstart 
+const str = 'Hello';
+const paddedStr = str.padStart(10, 'X');
+console.log(paddedStr); // Output: "XXXXXHello"
+
+//padEnd
+const str = 'Goodbye';
+const paddedStr = str.padEnd(10, '-');
+console.log(paddedStr); // Output: "Goodbye---"
+
+
 ```
 ---
+## 📘 Functions and Default Parameters
+const bookings = [];
+const createBooking = function (
+    flightNum=1,
+    numPassengers = 1,
+    price = 199 * numPassengers
+) {
+    console.log(flightNum, numPassengers, price);
+};
+
+createBooking('LH1')
+createBooking('LH1', 3);
+createBooking('LH1', undefined, 2);
+
+⚠️ Note :
