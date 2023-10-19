@@ -690,6 +690,7 @@ console.log(paddedStr); // Output: "Goodbye---"
 ```
 ---
 ## 📘 Functions and Default Parameters
+```javascript
 const bookings = [];
 const createBooking = function (
     flightNum=1,
@@ -703,4 +704,75 @@ createBooking('LH1')
 createBooking('LH1', 3);
 createBooking('LH1', undefined, 2);
 
-⚠️ Note :
+```
+⚠️ Note : ?????
+Dought so Don't Write topic
+---
+## 📘 Call, Apply And Bind Method
+* In JavaScript, the call, apply, and bind methods are used to manipulate the value of the _**this**_ keyword within a function and allow you to pass arguments to the function. These methods are often used in situations where you want to control the context in which a function is executed.
+
+***
+
+* **Call**
+1. The call method allows you to call a function with a specified this value and individual arguments.
+2. It takes the context (the object that should be used as this) as its first argument, followed by the arguments to be passed to the function.
+3. The function is immediately invoked.
+```javascript
+const quatarAirline = {
+    airline: 'Quatar Airline',
+    booking: [],
+    bookingNumber: 'DDH9914',
+    book(flightNum, name) {
+      console.log(`${name} book is set on ${this.airline} Booking Number: ${this.bookingNumber} Flight: ${flightNum}`);
+      this.booking.push({ flight: `${flightNum} ${this.airline}`, name });
+    },
+  };
+  quatarAirline.book('DDSU','David');
+const book=quatarAirline.book;
+indianAirline={
+airline:'Indian Airline',
+booking:[],
+bookingNumber:'AAGH991456',
+};
+
+book.call(indianAirline,'AAH4456','Aman');
+console.log(indianAirline);
+
+jetAirline={
+    airline:'Jeet Airline',
+    booking:[],
+    bookingNumber:'AAGH991456',
+    };
+book.call(jetAirline,'BBH1234','Deep');
+console.log(jetAirline);
+
+// output
+// David book is set on Quatar Airline Booking Number: DDH9914 Flight: DDSU
+// Aman book is set on Indian Airline Booking Number: AAGH991456 Flight: AAH4456
+// {airline: 'Indian Airline', booking: Array(1), bookingNumber: 'AAGH991456'}
+// Deep book is set on Jeet Airline Booking Number: AAGH991456 Flight: BBH1234
+// {airline: 'Jeet Airline', booking: Array(1), bookingNumber: 'AAGH991456'}
+```
+
+***
+* **Apply Method**
+1. The apply method is similar to call, but it takes an array or an array-like object as the second argument, which is used as the list of arguments for 
+    the function.
+2. It is useful when you have an array of arguments to pass to a function.
+```javascript
+const flightData=['BBAS9987','Amisha'];
+book.apply(jetAirline,flightData);
+console.log(jetAirline)
+
+// output
+// Amisha book is set on Jeet Airline Booking Number: AAGH991456 Flight: BBAS9987
+// {airline: 'Jeet Airline', booking: Array(2), bookingNumber: 'AAGH991456'}
+```
+
+***
+* **Bind Method**
+1. The bind method is used to create a new function with a specified this value, without invoking the function immediately.
+2. It returns a new function that, when called, will have the specified this value.
+```javascript
+
+```
