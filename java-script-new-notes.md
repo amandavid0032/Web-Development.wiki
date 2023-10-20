@@ -775,4 +775,52 @@ console.log(jetAirline)
 2. It returns a new function that, when called, will have the specified this value.
 ```javascript
 
+const quatarAirline = {
+    airline: 'Quatar Airline',
+    booking: [],
+    bookingNumber: 'DDH9914',
+    itiacode:'LH',
+    book(flightNum, name) {
+      console.log(`${name} book is set on ${this.airline} Booking Number: ${this.bookingNumber} flight:${this.itiacode}${flightNum}`);
+      this.booking.push({ flight: `${flightNum} ${this.airline}`, name });
+    },
+  };
+  quatarAirline.book('DDSU','David');
+const book=quatarAirline.book;
+
+const bookEm=book.bind(quatarAirline,23);   // also set the value that can't be changed
+bookEm('Aman');
+bookEm('deep');
+bookEm(23,'Kondal')
 ```
+---
+## 📘 IIFEs
+* Immediately Invoked Function Expressions - A function that is executed right after it is created.
+* This function run once means not get store any where so we cannot call at any instance.
+```javascript
+
+(function(){
+  console.log('this will run one time');
+  const it=23;
+  })();   //it's not define because it scope it private
+
+  (()=>console.log('this run one time and never run again'))();
+  {
+    const it=23;
+    var ittt=23;
+  }
+  console.log(it);    //output not Defimed
+  console.log(ittt);
+
+  // function are special objects, here we are creating function object and function has sepcial property that '() invoking a function' hence called IIFE
+(function doubleNumber(num){
+  return num * 2;
+}(5));  // 10
+
+// Function object get called
+var greeting = function(name) {
+  return 'Hello' + name;
+}('Tony');
+console.log(greeting)       // Hello Tony
+```
+---
