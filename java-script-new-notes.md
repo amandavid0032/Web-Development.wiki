@@ -824,3 +824,5 @@ var greeting = function(name) {
 console.log(greeting)       // Hello Tony
 ```
 ---
+## 📘 Closure 
+later done now stand by
