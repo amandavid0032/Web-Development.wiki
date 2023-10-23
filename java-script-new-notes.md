@@ -825,4 +825,66 @@ console.log(greeting)       // Hello Tony
 ```
 ---
 ## 📘 Closure 
-later done now stand by
+* closure is an inner function that has access to the scope of an enclosing function.
+* we don't create closure manually like we create a new array or a new function so a closure simply happens automatically in certain situations, we just need to recognize those situations.
+
+* Closure has access to variables in 3 separate Scopes :
+1. Variables in its own scope.
+2. Variables in the scope of the outer function.
+3. Variables in the global scope.
+```javascript
+function outerFunction() {
+  var outerVar = 10;
+
+  function innerFunction() {
+    console.log(outerVar); // innerFunction can still access outerVar
+  }
+
+  return innerFunction;
+}
+
+var closure = outerFunction();
+closure(); // This will log 10, even though outerFunction has finished executing.
+
+```
+* The closure also has access to parameters :
+1. Its own Parameters.
+2. Parameters of outer function(s).
+
+```javascript
+function greet(whattosay){
+    // it return function object which is created on fly
+    return function (name) {
+        console.log(whattosay + ' ' + name)
+    }
+}
+var sayHi = greet('Hi');
+// then we are invoking a function
+sayHi('Tony');
+```
+![closures-1 (1)](https://github.com/amandavid0032/Web-Development/assets/86879390/a299cc6a-3824-44da-8f8a-54b43a1017ec)
+![closures-2 (1)](https://github.com/amandavid0032/Web-Development/assets/86879390/d2551c56-4247-4707-9814-667072d32b84)
+
+```javascript
+
+
+const secureBooking =function(){
+let pasengercount= 0;
+return function(){
+  pasengercount++;
+  console.log(`${pasengercount}: pasenger`)
+}
+}
+const booker=secureBooking();
+booker();
+booker();
+booker();
+// 1: pasenger
+// 2: pasenger
+// 3: pasenger
+```
+![Screenshot (234)](https://github.com/amandavid0032/Web-Development/assets/86879390/f16323eb-7300-4011-9ee1-efade409a5af)
+![Screenshot (243)](https://github.com/amandavid0032/Web-Development/assets/86879390/6978a852-9924-4bfd-94ea-1e76b60ae1cf)
+![Screenshot (245)](https://github.com/amandavid0032/Web-Development/assets/86879390/1d614f2f-684e-4327-a2b9-a5cbca0a4753)
+![Screenshot (246)](https://github.com/amandavid0032/Web-Development/assets/86879390/b6a79442-dfc7-4e35-a39d-ab9a6499c08a)
+![Screenshot (247)](https://github.com/amandavid0032/Web-Development/assets/86879390/b4cdcaff-0715-4634-9cd3-836e2f55bd1f)
