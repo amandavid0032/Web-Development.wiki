@@ -847,6 +847,7 @@ var closure = outerFunction();
 closure(); // This will log 10, even though outerFunction has finished executing.
 
 ```
+![Screenshot (239)](https://github.com/amandavid0032/Web-Development/assets/86879390/0e16a034-f295-4a25-aca4-664dbe29da98)
 * The closure also has access to parameters :
 1. Its own Parameters.
 2. Parameters of outer function(s).
@@ -888,3 +889,27 @@ booker();
 ![Screenshot (245)](https://github.com/amandavid0032/Web-Development/assets/86879390/1d614f2f-684e-4327-a2b9-a5cbca0a4753)
 ![Screenshot (246)](https://github.com/amandavid0032/Web-Development/assets/86879390/b6a79442-dfc7-4e35-a39d-ab9a6499c08a)
 ![Screenshot (247)](https://github.com/amandavid0032/Web-Development/assets/86879390/b4cdcaff-0715-4634-9cd3-836e2f55bd1f)
+***
+⚠️ Note : conceptual Example
+```javascript
+let f;
+const a=function(){
+  const s=23;
+ f= function(){
+ console.log(s*44);
+}
+}
+
+const h= function(){
+  const b=777;
+  f= function(){
+    console.log(b*44);
+   }
+}
+a();
+f(); //1012
+//Re-assigning f function
+h();
+f(); //34188
+```
+
