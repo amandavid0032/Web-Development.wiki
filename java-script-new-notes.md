@@ -912,4 +912,40 @@ f(); //1012
 h();
 f(); //34188
 ```
+---
+## 📘 Array & Array Method
+```javascript
+// slice Return new array
+const arr=[1,2,3,'aman','david','1234',5,6];
+console.log(arr.slice(4));   //['david', '1234', 5, 6] 
+console.log(arr.slice(2,4)); //[3, 'aman']
+console.log(arr.slice(-2));  //[5, 6]
+console.log(arr.slice(1,-3)); // [2, 3, 'aman', 'david']
+console.log(arr.slice()); // [1, 2, 3, 'aman', 'david', '1234', 5, 6] sallow copy of array
+
+// Splice 
+//change the original array  so it mutates that array
+arr.splice(-1)
+console.log(arr); //[1, 2, 3, 'aman', 'david', '1234', 5]
+arr.splice(3,4);  
+console.log(arr); //[1, 2, 3]
+
+//REVERSE also mutates the array
+console.log(arr.reverse(arr)); // [3, 2, 1]
+
+//CONCAT
+arr2=['Deep','Amisha',9,8,7];
+const letter =arr.concat(arr2);
+console.log(letter) // [3, 2, 1, 'Deep', 'Amisha', 9, 8, 7]
+
+//JOIN
+console.log(letter.join('.')); //3.2.1.Deep.Amisha.9.8.7
+
+//NEW AT METHOD
+const newArr=[1,2,3,4,5,6,7,8,9];
+console.log(newArr[6]); //7  
+console.log(newArr.at(6,2)) //7 Both are working same 
+console.log(newArr.at(-1))
+
+```
 
