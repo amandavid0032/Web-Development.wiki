@@ -947,5 +947,35 @@ console.log(newArr[6]); //7
 console.log(newArr.at(6,2)) //7 Both are working same 
 console.log(newArr.at(-1))
 
+// Set 
+const news=new Map(
+[  [1,'Hello Aman'],
+  ['Aman','Patiala'],
+  ['Patiala','Punjab'],
+  [true,'Yes its is true'],
+  [false,'Yes its is false' ],
+])
+news.forEach(function(value,key,map){
+  console.log(`${key} ${value}`)
+})
+// Aman Patiala
+// Patiala Punjab
+// true Yes its is true
+// false Yes its is false
+
+
+
+// Set are no keys And index  
+const set=new Set(['Aman','David','Kondal','Aman','David','Deep'])
+set.forEach(function(value,key,map){
+  console.log(`${key} ${value}`)
+})
+
+// Aman Aman
+// David David
+// Kondal Kondal
+// Deep Deep
+
 ```
+
 
