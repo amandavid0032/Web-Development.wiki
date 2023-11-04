@@ -611,9 +611,17 @@ console.log(question)   //  {'question' => 'what is the best programming langua
 // true : correct
 // false : Try Again
 
-
 // Converting into array once again
 const array = [...questions];
+
+// map Method Return new array with new element it's Don't Muttate the array  
+const movementstest=[5000, 3400, -150, -790, -3210, -1000, 8500, -30];
+const Usd=77.1;
+const movementsUSD=movementstest.map(function(mov){
+return  Math.trunc(mov*Usd); 
+})
+console.log(movementstest);
+console.log(movementsUSD);
 ```
 ---
 ## 📘  Source Of Data
