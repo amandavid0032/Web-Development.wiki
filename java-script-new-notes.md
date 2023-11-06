@@ -922,40 +922,68 @@ f(); //34188
 ```
 ---
 ## 📘 Array & Array Method
+1.  slice
+2.  splice (mutate original)
+3.  reverse (mutate original)
+4.  join
+5.  at(1) & at(-1)
+6.  Map
+7.  Filter
+8.  Reduce
+9.  Sort
+10. some (return true/false)
+11. every (return true/false)
+12. include (return true/false)
+13. indexOf (return index)
+14. find (return value)
+15. findIndex(return value index)
+16. flat
+17. flatMap
+18. new Array(7).fill(1)
+
+* Slice
 ```javascript
-// slice Return new array
+// slice Don't Mutate a Array
 const arr=[1,2,3,'aman','david','1234',5,6];
 console.log(arr.slice(4));   //['david', '1234', 5, 6] 
 console.log(arr.slice(2,4)); //[3, 'aman']
 console.log(arr.slice(-2));  //[5, 6]
 console.log(arr.slice(1,-3)); // [2, 3, 'aman', 'david']
 console.log(arr.slice()); // [1, 2, 3, 'aman', 'david', '1234', 5, 6] sallow copy of array
-
-// Splice 
+```
+* Splice
+```javascript
 //change the original array  so it mutates that array
 arr.splice(-1)
 console.log(arr); //[1, 2, 3, 'aman', 'david', '1234', 5]
 arr.splice(3,4);  
 console.log(arr); //[1, 2, 3]
-
+```
+* Reverse
+```javascript
 //REVERSE also mutates the array
 console.log(arr.reverse(arr)); // [3, 2, 1]
-
-//CONCAT
+```
+* CONCAT
+```javascript
 arr2=['Deep','Amisha',9,8,7];
 const letter =arr.concat(arr2);
 console.log(letter) // [3, 2, 1, 'Deep', 'Amisha', 9, 8, 7]
-
-//JOIN
+```
+* JOIN
+```javascript
 console.log(letter.join('.')); //3.2.1.Deep.Amisha.9.8.7
-
+```
+* AT Method
+```javascript
 //NEW AT METHOD
 const newArr=[1,2,3,4,5,6,7,8,9];
 console.log(newArr[6]); //7  
 console.log(newArr.at(6,2)) //7 Both are working same 
 console.log(newArr.at(-1))
-
-// Set 
+```
+* Map 
+```javascript
 const news=new Map(
 [  [1,'Hello Aman'],
   ['Aman','Patiala'],
@@ -970,9 +998,9 @@ news.forEach(function(value,key,map){
 // Patiala Punjab
 // true Yes its is true
 // false Yes its is false
-
-
-
+```
+* Set
+```javascript
 // Set are no keys And index  
 const set=new Set(['Aman','David','Kondal','Aman','David','Deep'])
 set.forEach(function(value,key,map){
@@ -983,7 +1011,33 @@ set.forEach(function(value,key,map){
 // David David
 // Kondal Kondal
 // Deep Deep
+```
+* Sort
+```javascript
+
+//Sort
+const newArr=['David','kondal','Natick','Aman','Abb']
+console.log(newArr.sort());
+
+const Arr=[1,6,5,2,3,0,7,8,9,4];
+//Dessending Oder
+Arr.sort((a,b)=>b-a);
+console.log(Arr); // [9, 8, 7, 6, 5, 4, 3, 2, 1, 0]
+
+//Assending Oder
+Arr.sort((a,b)=>a-b);
+console.log(Arr); // [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+```
+* Flatten Array
+```javascript
+const arr=[[1,5,2,,18,21,3,4],[0,7,8,9,10],11,12,13];
+console.log(arr.flat()); // [1, 5, 2, 18, 21, 3, 4, 0, 7, 8, 9, 10, 11, 12, 13]
+
+console.log(arr.slice(2)); // [11, 12, 13]
+
+console.log(arr); //  [Array(8), Array(5), 11, 12, 13]
 
 ```
 
+---
 
