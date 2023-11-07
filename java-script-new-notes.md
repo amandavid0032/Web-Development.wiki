@@ -1037,6 +1037,20 @@ console.log(arr.slice(2)); // [11, 12, 13]
 
 console.log(arr); //  [Array(8), Array(5), 11, 12, 13]
 
+var arr = [1, [2, [3, [4, [5, [6, [7, 8, [9, 10]]]]]]]];
+var result = arr.flat();
+console.log(result);  // [1, 2, Array(2)]
+
+var result = arr.flat(Infinity);
+console.log(result); // [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+
+var z=new Array(8).fill(1);
+console.log(z);
+
+var z = Array.from({ length: 10 }, (paremeter, i) => i+1);
+console.log(z);
+
 ```
 
 ---
