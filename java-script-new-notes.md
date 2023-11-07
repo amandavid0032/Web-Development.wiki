@@ -1044,7 +1044,6 @@ console.log(result);  // [1, 2, Array(2)]
 var result = arr.flat(Infinity);
 console.log(result); // [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 
-
 var z=new Array(8).fill(1);
 console.log(z);
 
@@ -1052,6 +1051,19 @@ var z = Array.from({ length: 10 }, (paremeter, i) => i+1);
 console.log(z);
 
 ```
+Creating & Filling Array
+```javascript
 
+const s = new Array (7);
+console.log(s);
+s.fill(1,3,6)
+console.log(s) 
+
+var z=new Array(8).fill(1);
+console.log(z);
+
+var z = Array.from({ length: 10 }, (paremeter, i) => i+1);
+console.log(z);
+```
 ---
 
