@@ -1051,7 +1051,7 @@ var z = Array.from({ length: 10 }, (paremeter, i) => i+1);
 console.log(z);
 
 ```
-Creating & Filling Array
+* Creating & Filling Array
 ```javascript
 
 const s = new Array (7);
@@ -1064,6 +1064,32 @@ console.log(z);
 
 var z = Array.from({ length: 10 }, (paremeter, i) => i+1);
 console.log(z);
+```
+* Some
+```javascript
+// Return True or false
+const movements = [200, 450, -400, 3000, -650, -130, 70, 1300];
+const anydeposite=movements.some(mov=>mov>100000);
+console.log(anydeposite)   // false
+```
+* Every
+```javascript
+// True where all the condition turein array
+
+const x=[1,2,3,4,566,77567];
+const everycheck1=x.every(mov=>mov>0);
+const everycheck=movements.every(mov=>mov>0);
+console.log(everycheck); //false
+console.log(everycheck1)
+```
+![Screenshot (250)](https://github.com/amandavid0032/Web-Development/assets/86879390/1cf6933a-a45f-4d0b-aaa9-d73a257abed6)
+
+*Map
+```javascript
+
+```
+* Find
+```javascript
 ```
 ---
 
