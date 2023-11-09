@@ -82,7 +82,7 @@ console.log('25'*'2') // // 50 because it convert it into number and multiply it
 ```
 ---
 ## 📘 DOM (Document Object Model)
-Dom is stand for **Document object model** Structured representation Of Html Documents Allow Javascpit To access Html Elements And style Elements To Manipulate Them (change Text Html attribute  and even css Styles)
+* Dom is stand for **Document object model** Structured representation Of Html Documents Allow Javascpit To access Html Elements And style Elements To Manipulate Them (change Text Html attribute  and even css Styles)
 ![Screenshot (223)](https://github.com/amandavid0032/Web-Development/assets/86879390/3b592518-8c55-4286-851b-7dc200a5c58d)
 ![Screenshot (225)](https://github.com/amandavid0032/Web-Development/assets/86879390/5d333f0c-d9fb-4ad0-a0ce-e0d140f89138)
 ![Screenshot (224)](https://github.com/amandavid0032/Web-Development/assets/86879390/77c850f7-1e2e-47a5-9fe9-6af5c7d6f37b)
@@ -1084,10 +1084,19 @@ console.log(everycheck1)
 ```
 ![Screenshot (250)](https://github.com/amandavid0032/Web-Development/assets/86879390/1cf6933a-a45f-4d0b-aaa9-d73a257abed6)
 
-*Map
+* Filter
 ```javascript
-
+// It's pick out only elements that meet  ceratin condition and creates a new array with elements that pass a test    
+const movements = [200, 450, -400, 3000, -650, -130, 70, 1300];
+const deposits=movements.filter(function(mov){
+  return mov>0;
+});
+console.log(deposits);  
 ```
+* 
+
+
+
 * Find
 ```javascript
 ```
