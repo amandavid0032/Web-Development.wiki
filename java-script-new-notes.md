@@ -1101,4 +1101,31 @@ console.log(deposits);
 ```javascript
 ```
 ---
+## 📘 Dates and Times
+* create Date
+```javascripts
+let now = new Date();
+console.log(now);
+//Tue Jan 02 2024 21:28:47 GMT+0530 (India Standard Time)
 
+now = new Date('Jan 2,2024');
+console.log(now);
+//Tue Jan 02 2024 00:00:00 GMT+0530 (India Standard Time)
+
+now = new Date('December 24, 2015');
+console.log(now);
+//Thu Dec 24 2015 00:00:00 GMT+0530 (India Standard Time)
+```
+* Get Date Paramters : getMethods()
+```javascript
+const d = new Date();
+console.log(d.getDate());
+console.log(d.getMonth());
+console.log(d.getFullYear());
+console.log(d.getHours());
+console.log(d.getMinutes());
+console.log(d.getSeconds());
+console.log(d.toLocaleString());
+console.log(d.getTime());
+console.log(Date.now());
+```
