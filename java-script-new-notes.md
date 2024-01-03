@@ -1129,3 +1129,25 @@ console.log(d.toLocaleString());
 console.log(d.getTime());
 console.log(Date.now());
 ```
+* Set Date Parameters : setMethods()
+```javascripts
+// Set Month
+const d = new Date();
+d.setMonth(1);
+console.log(d);
+//Tue Feb 07 2023 15:56:57 GMT+0530 (India Standard Time)
+
+// Set Date
+const date = new Date("june 21 2017");
+// Adding One Day in given Date
+date.setDate(date.getDate() + 1)
+// Subtracting One Day in given Date
+date.setDate(date.getDate() - 1)
+date.toDateString()
+
+// Set Minute
+const c = new Date();
+c.setMinutes(c.getMinutes() + 2);
+let t = c.getTime();
+console.log(t)
+```
