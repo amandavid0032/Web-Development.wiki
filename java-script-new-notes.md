@@ -1130,7 +1130,7 @@ console.log(d.getTime());
 console.log(Date.now());
 ```
 * Set Date Parameters : setMethods()
-```javascripts
+```javascript
 // Set Month
 const d = new Date();
 d.setMonth(1);
@@ -1150,4 +1150,82 @@ const c = new Date();
 c.setMinutes(c.getMinutes() + 2);
 let t = c.getTime();
 console.log(t)
+```
+* Show data according to Countries like date format, current format, time, 5 days ago etc
+ 1.  Dates : day, month, year, hours, minuts, seconds, date, weekend, week,
+  And also change date according to the region(like us assia etc)  
+```javascript
+/*
+US English      en-US
+British English en-GB
+Korean          ko-KR
+Arabi           ar-EG
+Japanese        ja-JP-u-ca-japanese
+Balinese        ban", "id  
+*/  
+let now = new Date();
+let d = new Intl.DateTimeFormat('en-US', {
+    hour: 'numeric',
+    minute: 'numeric',
+    day: "numeric",
+    month: "long",
+    year: "2-digit",
+    weekday: "long"
+});
+console.log(d.format(now));
+
+// Friday, January 5, 24 at 8:21 PM
+
+
+// Simple
+const f = new Intl.DateTimeFormat('en-us', {
+})
+console.log(f.format());        // 1/5/2024
+
+Simple
+const f = new Intl.DateTimeFormat('en-us', {
+    dateStyle: "full",
+    timeStyle: "full"
+})
+console.log(f.format());        // Friday, January 5, 2024 at 8:25:55 PM India Standard Time
+
+// Complex One
+const today = new Date();
+console.log(today.toLocaleString());    // 5/1/2024, 8:26:15 pm
+
+const f = new Intl.DateTimeFormat('en-us', {
+    dateStyle: "full",
+    timeStyle: "full"
+    // dayPeriod: "long"
+})
+
+console.log(f.format());   // Friday, January 5, 2024 at 8:27:01 PM India Standard Time
+```
+* Relative Time
+```javascript
+const f = new Intl.RelativeTimeFormat('en-us', {
+    style: "long"
+})
+console.log(f.format(-4, "days"))
+```
+2.Numbers : currency, style, units, useGroping
+```javascript
+// Simple Representation
+const number = 1111122223333444.1;
+const f = new Intl.NumberFormat("en-us", {
+    currency: 'USD',
+    style: "currency"
+})
+
+console.log(f.format(number));  // $1,111,122,223,333,444.10
+
+
+// Compact Representation
+
+const number = 11133444.1;
+const f = new Intl.NumberFormat("en-us", {
+    notation: "compact"
+})
+
+console.log(f.format(number));          // 11M  (Million)
 ```
