@@ -73,10 +73,11 @@ $(document).ready(function() {
 ```
 ---
 ## 📘 Keyboard Event
-*Keyboard events in JavaScript and jQuery allow you to capture and respond to user interactions with the keyboard. The primary keyboard events are:
-1.keydown: Triggered when a key is pressed down.
-2.keyup: Triggered when a key is released.
-3.keypress: Triggered when a key is pressed down and produces a character. Note that not all keys produce a character when pressed.
+* Keyboard events in JavaScript and jQuery allow you to capture and respond to user interactions with the keyboard. 
+* The primary keyboard events are
+* keydown: Triggered when a key is pressed down.
+* keyup: Triggered when a key is released.
+* keypress: Triggered when a key is pressed down and produces a character. Note that not all keys produce a character when pressed.
 ```javascript
  $(document).ready(function() {
         $('body').keypress(function() {
