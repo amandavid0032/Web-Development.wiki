@@ -302,3 +302,14 @@ echo htmlentities($link, ENT_NOQUOTES);
 
 ```
 **html_entity_decode**
+* html_entity_decode function is used to convert HTML entities back into their corresponding characters. 
+```Php
+
+$str = "&lt;a href=&quot;http://localhost/pratice/pratice.php&quot;&gt;&lt;/a&gt";
+echo html_entity_decode($str, ENT_COMPAT); // Will only convert double quotes
+echo "<br>"; //Output <a href="http://localhost/pratice/pratice.php">
+echo html_entity_decode($str, ENT_QUOTES); // Converts double and single quotes
+echo "<br>";//Output <a href="http://localhost/pratice/pratice.php">
+echo html_entity_decode($str, ENT_NOQUOTES); // Does not convert any quotes
+echo"<br>";//Output <a href=&quot;http://localhost/pratice/pratice.php&quot;>
+```
