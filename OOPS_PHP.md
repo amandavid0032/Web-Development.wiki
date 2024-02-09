@@ -538,3 +538,7 @@ $object = new Base();
 // Call the calculate method with specific values to perform calculations and output results
 $object->calculate(20, 30, 40);
 ```
+
+***
+**Traits Method Overriding**
+* 
