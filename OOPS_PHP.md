@@ -491,3 +491,5 @@ echo "Sum: " . Calculator::add(5, 3) . "<br>"; // Output: 8
 echo "Product: " . Calculator::multiply(5, 3) . "<br>"; // Output: 15
 
 ```
+---
+## 📘 Traits
