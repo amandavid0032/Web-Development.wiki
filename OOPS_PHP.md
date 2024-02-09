@@ -445,11 +445,11 @@ b. multilevel inheritance possible in classes (abstract or Concret class)
 
 3.Static members in a class are properties or methods that belong to the class itself rather than to instances (objects) of the class. 
 
-4. We use self:: insted of $this-> beacuse here we are not creating Objects 
+4.We use self:: insted of $this-> beacuse here we are not creating Objects 
 
-5. To access a static method use the class name, double colon (::), and the method name:
+5.To access a static method use the class name, double colon (::), and the method name:
 
-6. when we declare static variables and its values then it will share by all the objects of class. Thus static variables will be assigned memory once rather assigning it to each and every object.
+6.when we declare static variables and its values then it will share by all the objects of class. Thus static variables will be assigned memory once rather assigning it to each and every object.
 
 
 ```Php
@@ -493,3 +493,48 @@ echo "Product: " . Calculator::multiply(5, 3) . "<br>"; // Output: 15
 ```
 ---
 ## 📘 Traits
+
+1.Traits are used to declare methods that can be used in multiple classes. Traits can have methods and abstract methods that can be used in multiple classes, and the methods can have any access modifier (public, private, or protected).
+
+2.We can use multiple behaviors using multiple trait in single class 
+
+3.Traits are used to declare methods that can be used in multiple classes. Traits can have methods and abstract methods that can be used in multiple classes, and the methods can have any access modifier (public, private, or protected).
+
+4.Traits are declared with the 'trait' keyword and 'use' keyword is use for trait to inheritance
+
+![Screenshot (302)](https://github.com/amandavid0032/Web-Development/assets/86879390/f3c54791-058b-4d95-a645-b8487fc799a8)
+
+***
+```Php
+
+trait Getter {
+ 
+    public function get($a, $b, $c) {
+        return $a * $b * $c;
+    }
+
+    public function set($a, $b, $c) {
+        return $a + $b + $c;
+    }
+}
+
+class Base {
+    use Getter; // Using the Getter trait in the Base class
+
+    // Method to perform calculations and output results
+    public function calculate($a, $b, $c) {
+        // Call the inherited 'set' method from the Getter trait
+        $result1 = $this->set($a, $b, $c);
+        // Call the 'get' method from the Getter trait
+        $result2 = $this->get($a, $b, $c);
+
+        echo "Result of set: $result1<br/>";
+        echo "Result of get: $result2";
+    }
+}
+
+// Create an object of the Base class
+$object = new Base();
+// Call the calculate method with specific values to perform calculations and output results
+$object->calculate(20, 30, 40);
+```
