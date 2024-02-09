@@ -541,4 +541,41 @@ $object->calculate(20, 30, 40);
 
 ***
 **Traits Method Overriding**
-* 
+1.traits don't directly support method overriding as classes do with inheritance. However, you can achieve a similar effect by using a technique called "trait precedence" or "trait method aliasing."
+
+2.To resolve the Conflict between traits when they have same function in all traits then we use 'insteadof' keyword to resolve the issue or we can change the name of function using alias. 
+```php
+
+//  Here coding runing with periorty 
+trait Getter {
+ 
+    public function hi() {                      // 2 periorty
+    echo "hello from getter";
+	}
+
+}
+ trait G{
+	public function hi() {                      // 2 periorty
+		echo "hello from g";
+		}
+ }
+
+class main{
+	function hi(){                           // 3 periorty
+		echo "hello from main";
+	}
+}
+class Base extends main {
+    use Getter; 
+
+    public function hi() {                     // 1 periorty
+		echo "hello from Base";  
+		}
+
+    }
+
+
+// Create an object of the Base class
+$object = new Base();
+$object->hi();   //hello from Base
+```
