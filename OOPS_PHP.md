@@ -445,6 +445,13 @@ b. multilevel inheritance possible in classes (abstract or Concret class)
 
 3.Static members in a class are properties or methods that belong to the class itself rather than to instances (objects) of the class. 
 
+4. We use self:: insted of $this-> beacuse here we are not creating Objects 
+
+5. To access a static method use the class name, double colon (::), and the method name:
+
+6. when we declare static variables and its values then it will share by all the objects of class. Thus static variables will be assigned memory once rather assigning it to each and every object.
+
+
 ```Php
 // Static Properties:
 class Example {
