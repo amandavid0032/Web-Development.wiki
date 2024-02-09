@@ -599,19 +599,55 @@ class main{
 }
 class Base extends main {
     use Getter;
-    use G;                                //Fatal error: Trait method G::hi has not been applied as Base::hi, because of collision with Getter::hi 
-	// can't use 2 traits in this to resolve this isssue use insteadof keyword to resolve this issue   
+    use G;                                
 }                                 
  
 
 // Create an object of the Base class
 $object = new Base();
-$object->hi();   //
+$object->hi();   //Fatal error: Trait method G::hi has not been applied as Base::hi, because of collision with Getter::hi 
+         	// can't use 2 traits in this to resolve this isssue use insteadof keyword to resolve this issue     
 ```
 
 ***
 **Insteadof**
-1. To resolve the issue of 2 traits with same function use insteadof to solve the issue 
+1. Use the `insteadof` keyword to resolve the issue of two traits having the same function and method.
+
+**Use bhot traits**
+1.If want to use bhot traits then us `as` keyword its change the name of function and use it 
 ```php
 
+trait Getter {
+ 
+    public function hi() {                     
+    echo "hello from getter";
+	}
+
+}
+ trait G{
+	public function hi() {                
+		echo "hello from g";
+		}
+ }
+
+class main{
+	function hi(){                      
+		echo "hello from main";
+	}
+}
+class Base extends main {
+    use Getter;
+    use G{
+		// G::hi insteadOf Getter;         //hello from g
+	  Getter::hi insteadOf G;             //hello from getter   
+		G::hi as Hello;                   //hello from g 
+	     
+	}                                 
+}                                 
+ 
+// Create an object of the Base class
+$object = new Base();
+$object->hi();
+echo"<br/>";  
+$object->Hello();             // use bhot function and just change thr name of function 
 ```
