@@ -554,12 +554,6 @@ trait Getter {
 	}
 
 }
- trait G{
-	public function hi() {                      // 2 periorty
-		echo "hello from g";
-		}
- }
-
 class main{
 	function hi(){                           // 3 periorty
 		echo "hello from main";
@@ -578,4 +572,46 @@ class Base extends main {
 // Create an object of the Base class
 $object = new Base();
 $object->hi();   //hello from Base
+```
+
+***
+**Traits with periort**
+```php
+
+//  Here coding runing with 2 traitis 
+trait Getter {
+ 
+    public function hi() {                      // 1 periorty
+    echo "hello from getter";
+	}
+
+}
+ trait G{
+	public function hi() {                      //  1periorty
+		echo "hello from g";
+		}
+ }
+
+class main{
+	function hi(){                           // 2 periorty
+		echo "hello from main";
+	}
+}
+class Base extends main {
+    use Getter;
+    use G;                                //Fatal error: Trait method G::hi has not been applied as Base::hi, because of collision with Getter::hi 
+	// can't use 2 traits in this to resolve this isssue use insteadof keyword to resolve this issue   
+}                                 
+ 
+
+// Create an object of the Base class
+$object = new Base();
+$object->hi();   //
+```
+
+***
+**Insteadof**
+1. To resolve the issue of 2 traits with same function use insteadof to solve the issue 
+```php
+
 ```
