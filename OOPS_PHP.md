@@ -383,6 +383,104 @@ echo $obj->getData();  //Hello Teacher
 2. An interface can define method names and arguments, but not the contents of the methods.
 
 3. Any classes implementing an interface must implements all methods defined by the interface.
-	4. A class can implements multiple interfaces.
-	5. An interface is declared using the "interface" keyword.
-	6. Interfaces can't maintain Non-abstract methods.
+	
+4. A class can implements multiple interfaces.
+
+5. An interface is declared using the "interface" keyword.
+
+6. Interfaces can't maintain Non-abstract methods.
+
+![Screenshot (300)](https://github.com/amandavid0032/Web-Development/assets/86879390/131bf41b-cf72-48ea-bb64-bba570b0b674)
+
+***
+```Php
+
+interface parent1{
+  function calu($a,$b);
+}
+interface parent2{
+  function sub($c,$d);
+}
+class childClass implements parent1,parent2{
+  public function calu($a,$b){
+    echo $a+$b;
+  }
+  public function sub($c,$d){
+    echo $c-$d;
+  }
+}
+$test=new childClass();
+$test->calu(20,35); //55
+echo"<br/>";
+$test=new childClass();
+$test->sub(20,15);//5
+```
+**difference Between Abstract and Interfaces** 
+
+Interface are similar to abstract classes. The difference between interfaces and abstract classes are:
+
+1. Interfaces cannot have properties, while abstract classes can
+
+2. All interface methods must be public, while abstract class methods is public or protected
+
+3. All methods in an interface are abstract, so they cannot be implemented in code and the abstract keyword is not necessary
+
+4. Interface is complete Abstarct Class but abstarct class is practially Abstarct 
+
+5. Interfaces can be extend another interface and implements in the class 
+
+6. We cannot create object of both
+
+7. We can implements many interface in single class but we can only extends one abstract at a time same as Concrete class therefore 
+
+a. multilevel and multilevel inheritance possible in Interfaces
+
+b. multilevel inheritance possible in classes (abstract or Concret class)
+
+---
+## 📘 Static Method 
+1.Static methods can be called directly - without creating an instance of the class first.
+
+2.Static methods are declared with the static keyword:
+
+3.Static members in a class are properties or methods that belong to the class itself rather than to instances (objects) of the class. 
+
+```Php
+// Static Properties:
+class Example {
+    public static $count = 0;
+
+    public function __construct() {
+        self::$count++; // Increment the static property count
+    }
+}
+
+// Accessing the static property without instantiation(object)
+echo "Initial count: " . Example::$count . "<br>"; // Output: 0
+
+// Instantiating two objects of Example class
+$obj1 = new Example();
+$obj2 = new Example();
+
+// Accessing the static property after instantiation(object)
+echo "Updated count: " . Example::$count . "<br>"; // Output: 2
+```
+
+***
+
+```Php
+class Calculator {
+    public static function add($a, $b) {
+        return $a + $b;
+    }
+
+    public static function multiply($a, $b) {
+        return $a * $b;
+    }
+}
+
+// Calling static methods directly without instantiation(object)
+echo "Sum: " . Calculator::add(5, 3) . "<br>"; // Output: 8
+echo "Product: " . Calculator::multiply(5, 3) . "<br>"; // Output: 15
+
+```
